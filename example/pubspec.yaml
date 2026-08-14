@@ -1,0 +1,21 @@
+name: jh_keyboard_helper_example
+description: Demonstrates the jh_keyboard_helper widgets.
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  jh_keyboard_helper:
+    path: ../
+  shared_preferences: ^2.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

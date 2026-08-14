@@ -1,0 +1,24 @@
+name: jh_keyboard_helper
+description: Predictable keyboard visibility, dismissal, barriers, and layout helpers for Flutter applications.
+version: 0.1.0
+homepage: https://github.com/DebugAlvin/jh_keyboard_helper
+repository: https://github.com/DebugAlvin/jh_keyboard_helper
+issue_tracker: https://github.com/DebugAlvin/jh_keyboard_helper/issues
+topics:
+  - keyboard
+  - focus
+  - layout
+  - widgets
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
